@@ -32,9 +32,12 @@
 - **Tablet & music-stand PDF viewer:** Two-page side-by-side spreads (auto-enabled on landscape tablets, with optional solo cover page), adaptive navigation rail on wide screens, Bluetooth page-turner pedal support, auto-scroll, and direct PDF markup (freehand pen, highlights, breath marks, and text notes).
 - **Accompaniments, MIDI & linked takes:**
   - Link audio recordings (with key shift, tempo, and loop controls), YouTube performances, and your own recorded vocal takes to any score.
-  - Practice **MIDI** accompaniments with a per-part mixer, adjustable singer-part level (*Off / Quiet / Full*), transposition, tempo control, and live pitch scoring.
+  - Practice **MIDI** accompaniments with a per-part mixer, a one-tap **Only this voice** solo mode (as well as *All voices* with adjustable singer-part level *Off / Quiet / Full* and quick *Mute/Unmute all* for other parts), transposition, tempo control, and live pitch scoring.
+  - Pull up a playable **score keyboard** right inside the PDF viewer (with Sustain and a shortcut to the full Rehearsal Piano) to find starting pitches or rehearse phrases on the spot.
 
 ### Studio (Instruments & Voice Lab)
+- **Rehearsal Piano:** Full multi-touch polyphonic keyboard with an ergonomic **2-row stacked layout** (for playing two-handed chords comfortably on phones) or **1-row wide layout**, interactive 5-octave scrub bar, **My range** snap, Sustain pedal, selectable timbres (*Grand Piano, Warm Piano, Harpsichord, Strings*), note/solfège labels, live chord & note readout, and optional live mic pitch monitor.
+- **Vocal Recorder & Studio Editor:** Record studio-grade 44.1 kHz 16-bit WAV takes (up to 30 minutes) with optional unprocessed raw mic capture, live dBFS VU meter & clip indicator, 3-second or 4-beat count-in, pause/resume, live waveform, and optional live pitch monitor. Then refine any take in the built-in **Studio Editor**: interactive waveform scrubbing, precision trim, 80 Hz rumble cut, auto-normalize (-1 dBFS), acoustics (*Dry / Room / Hall* reverb), `0.75× / 1.0× / 1.25×` playback speed, A–B/full loop, score linking, save/save-as-copy, and WAV sharing.
 - **Pitch Tuner & Vibrato Analyzer:** Note readout, cents gauge, 6-second pitch trace, and live vibrato rate/extent readout.
 - **Pitch Pipe & Drone:** Play reference pitches or hold a sustained root / root+fifth drone alongside a mini keyboard.
 - **Metronome:** Adjustable BPM, time signatures, and tap tempo.
@@ -44,7 +47,7 @@
 
 ### History, Trends & Privacy
 - **Practice insights & trends:** Daily goal ring, streak counter, weekly minutes, 7-day chart, filterable **Intonation Trend** chart (by time window and exercise with smoothed trendline), **Range Timeline**, session log, and CSV export.
-- **Saved Takes & A/B Comparison:** Link vocal recordings to scores, add study notes, and compare any two takes side-by-side (*Play A*, *Play B*, *A → B*, and intonation delta).
+- **Saved Takes & A/B Comparison:** Record new takes directly, open any saved take in the Studio Editor for trimming/EQ/reverb, link recordings to scores, add study notes, and compare any two takes side-by-side (*Play A*, *Play B*, *A → B*, and intonation delta).
 - **Home screen widget & daily reminders:** Glance at today's progress and jump straight into practice.
 - **Private & offline-first:** Everything stays on your device — no accounts, no analytics, no cloud lock-in. Export or restore a full **ZIP backup** (settings, history, custom exercises/routines, scores, and optionally saved vocal takes) anytime from **Settings**.
 
