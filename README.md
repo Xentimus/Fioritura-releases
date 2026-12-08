@@ -28,16 +28,17 @@
 - **Custom routines:** Build, reorder, and share your own practice sequences mixing built-in and custom exercises.
 
 ### Scores, Repertoire & Music-Stand Mode
-- **Public-domain sheet music:** Browse and download scores from **IMSLP** (with curated classical vocal starter chips) and **CPDL**, or import PDF, MIDI, and audio files directly from your phone (or via Android's *Open with / Share* menu).
+- **Public-domain sheet music:** Browse and download scores from **IMSLP** (with curated classical vocal starter chips) and **CPDL**, or import PDF, MIDI, MusicXML (`.musicxml` / `.mxl`), and audio files directly from your phone (or via Android's *Open with / Share* menu).
 - **Tablet & music-stand PDF viewer:** Two-page side-by-side spreads (auto-enabled on landscape tablets, with optional solo cover page), adaptive navigation rail on wide screens, Bluetooth page-turner pedal support, auto-scroll, and direct PDF markup (freehand pen, highlights, breath marks, and text notes).
-- **Accompaniments, MIDI & linked takes:**
+- **Score playback, accompaniments & linked takes:**
+  - **Docked Score Audio Player:** Play any linked or same-work **MIDI** or **MusicXML** score right underneath your open PDF pages with **6 audio sounds** (*Grand Piano, Warm Piano, Pipe Organ, Choir Voices, Strings, Harpsichord*), **Full score** or **Selected voices / Solo line** mixing, tempo, transposition, and A–B phrase loops.
   - Link audio recordings (with key shift, tempo, and loop controls), YouTube performances, and your own recorded vocal takes to any score.
-  - Practice **MIDI** accompaniments with a per-part mixer, a one-tap **Only this voice** solo mode (as well as *All voices* with adjustable singer-part level *Off / Quiet / Full* and quick *Mute/Unmute all* for other parts), transposition, tempo control, and live pitch scoring.
+  - Practice **MIDI & MusicXML** scores full-screen with a live piano roll, per-part mixer (*All voices* / *Only this voice* solo / custom lines), 6 audio sounds, transposition, tempo control, and live pitch scoring.
   - Pull up a playable **score keyboard** right inside the PDF viewer (with Sustain and a shortcut to the full Rehearsal Piano) to find starting pitches or rehearse phrases on the spot.
 
 ### Studio (Instruments & Voice Lab)
-- **Rehearsal Piano:** Full multi-touch polyphonic keyboard with an ergonomic **2-row stacked layout** (for playing two-handed chords comfortably on phones) or **1-row wide layout**, interactive 5-octave scrub bar, **My range** snap, Sustain pedal, selectable timbres (*Grand Piano, Warm Piano, Harpsichord, Strings*), note/solfège labels, live chord & note readout, and optional live mic pitch monitor.
-- **Vocal Recorder & Studio Editor:** Record studio-grade 44.1 kHz 16-bit WAV takes (up to 30 minutes) with optional unprocessed raw mic capture, live dBFS VU meter & clip indicator, 3-second or 4-beat count-in, pause/resume, live waveform, and optional live pitch monitor. Then refine any take in the built-in **Studio Editor**: interactive waveform scrubbing, precision trim, 80 Hz rumble cut, auto-normalize (-1 dBFS), acoustics (*Dry / Room / Hall* reverb), `0.75× / 1.0× / 1.25×` playback speed, A–B/full loop, score linking, save/save-as-copy, and WAV sharing.
+- **Rehearsal Piano:** Low-latency stereo multi-touch polyphonic keyboard with a rich multi-string grand piano engine, ergonomic **2-row stacked** / **1-row wide** layouts, full-height landscape mode, adaptive Wide/Medium/Compact key sizes, 5-octave scrub bar, **My range** snap, Sustain pedal, 4 timbres (*Grand Piano, Warm Piano, Harpsichord, Strings*), note/solfège labels, live chord & note readout, and optional live mic pitch monitor.
+- **Vocal Recorder, Noise Reduction & Recordings Library:** A two-tab (**Record | Library**) studio recorder capturing 44.1 kHz 16-bit WAV takes (up to 60 minutes) on a high-priority audio engine with unprocessed raw mic mode, live adjustable mic gain (`-6` to `+12 dB`) with soft-clip protection, transparent 28 Hz DC/sub-sonic filtering, live dBFS VU meter & clip indicator, count-in, pause/resume, live timestamped markers, and optional live pitch monitor. Includes **music-safe STFT spectral noise reduction** (*Off / Gentle / Moderate / Strong*) that removes room hiss and fan hum without dulling singing voice, vibrato, or piano resonance, plus a full **Recordings Library** (search, custom folders, favorites/stars, sorting, persistent scrubbing mini-player with speed/loop/markers, rename, duplicate, score linking, and A/B take comparison) and **Studio Editor** (waveform scrubbing, precision trim, before/after original compare, 80 Hz rumble cut, auto-normalize, *Dry / Room / Hall* reverb, and WAV sharing).
 - **Pitch Tuner & Vibrato Analyzer:** Note readout, cents gauge, 6-second pitch trace, and live vibrato rate/extent readout.
 - **Pitch Pipe & Drone:** Play reference pitches or hold a sustained root / root+fifth drone alongside a mini keyboard.
 - **Metronome:** Adjustable BPM, time signatures, and tap tempo.
@@ -47,7 +48,7 @@
 
 ### History, Trends & Privacy
 - **Practice insights & trends:** Daily goal ring, streak counter, weekly minutes, 7-day chart, filterable **Intonation Trend** chart (by time window and exercise with smoothed trendline), **Range Timeline**, session log, and CSV export.
-- **Saved Takes & A/B Comparison:** Record new takes directly, open any saved take in the Studio Editor for trimming/EQ/reverb, link recordings to scores, add study notes, and compare any two takes side-by-side (*Play A*, *Play B*, *A → B*, and intonation delta).
+- **Recordings Library & A/B Comparison:** Search and organize recordings into folders and starred favorites, scrub with speed/loop/marker controls in the docked mini-player, open any take in the Studio Editor for trimming/noise cleanup/reverb, link recordings to scores, add study notes, and compare any two takes side-by-side (*Play A*, *Play B*, *A → B*, and intonation delta).
 - **Home screen widget & daily reminders:** Glance at today's progress and jump straight into practice.
 - **Private & offline-first:** Everything stays on your device — no accounts, no analytics, no cloud lock-in. Export or restore a full **ZIP backup** (settings, history, custom exercises/routines, scores, and optionally saved vocal takes) anytime from **Settings**.
 
