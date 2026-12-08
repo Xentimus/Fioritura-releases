@@ -30,8 +30,9 @@
 ### Scores, Repertoire & Music-Stand Mode
 - **Public-domain sheet music:** Browse and download scores from **IMSLP** (with curated classical vocal starter chips) and **CPDL**, or import PDF, MIDI, MusicXML (`.musicxml` / `.mxl`), and audio files directly from your phone (or via Android's *Open with / Share* menu).
 - **Tablet & music-stand PDF viewer:** Two-page side-by-side spreads (auto-enabled on landscape tablets, with optional solo cover page), adaptive navigation rail on wide screens, Bluetooth page-turner pedal support, auto-scroll, and direct PDF markup (freehand pen, highlights, breath marks, and text notes).
-- **Score playback, accompaniments & linked takes:**
+- **Score playback, offline PDF note reader & accompaniments:**
   - **Docked Score Audio Player:** Play any linked or same-work **MIDI** or **MusicXML** score right underneath your open PDF pages with **6 audio sounds** (*Grand Piano, Warm Piano, Pipe Organ, Choir Voices, Strings, Harpsichord*), **Full score** or **Selected voices / Solo line** mixing, tempo, transposition, and A–B phrase loops.
+  - **Offline PDF Note Reader (OMR), Detected Notes Overlay & Interactive Note Fixer:** No MIDI or MusicXML file? Tap **Read this page** or **Read all pages** to scan sheet music directly from the PDF completely offline (adaptive binarization, micro-deskew, 5-line staff & multi-voice grouping, filled/hollow noteheads, stems, beams, barlines, and chords). Toggle **Show notes** to inspect color-coded detected notes directly on the page with a live follow-along playback cursor and automatic page turning, adjust key signature and per-staff clefs (*Treble / Bass / Alto*), or **tap any note to fix it** (pitch ±1 semitone with instant audio preview, `♭ / ♮ / ♯`, duration & dot, voice assignment, delete, or add missing notes by tapping a staff) — with all edits saved automatically.
   - Link audio recordings (with key shift, tempo, and loop controls), YouTube performances, and your own recorded vocal takes to any score.
   - Practice **MIDI & MusicXML** scores full-screen with a live piano roll, per-part mixer (*All voices* / *Only this voice* solo / custom lines), 6 audio sounds, transposition, tempo control, and live pitch scoring.
   - Pull up a playable **score keyboard** right inside the PDF viewer (with Sustain and a shortcut to the full Rehearsal Piano) to find starting pitches or rehearse phrases on the spot.
@@ -55,3 +56,38 @@
 ### Personalization & Languages
 - **Languages:** Full **English** and **Greek** support (switchable in-app or via Android 13+ per-app language settings).
 - **Appearance:** 12 color themes (including classical palettes *Opera, Manuscript, Baroque, Nocturne, Stradivari, Grand Piano, Bel Canto*, plus *Dynamic* Material You on Android 12+), Light / Dark / Pure Black modes, optional classic serif headings, and 6 selectable classical app icons.
+
+---
+
+## Development
+
+### Build
+Requires JDK 17 or 21 (Gradle 9.6.0 wrapper, AGP 9.5.3, Kotlin 2.2.10).
+
+```bash
+./gradlew assembleDebug                                  # debug APK
+./gradlew installDebug                                   # build and install on a connected device
+./gradlew testDebugUnitTest                              # JVM unit tests
+./gradlew assembleRelease -PfiorituraVersion=2.0.0       # minified release APK
+```
+
+Without `-PfiorituraVersion`, builds default to `0.0.0-dev`. Release builds are signed when a keystore is configured via a gitignored `keystore.properties` in the repo root (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`) or `FIORITURA_KEYSTORE*` / `FIORITURA_KEY_*` environment variables; otherwise Gradle outputs `app-release-unsigned.apk`.
+
+### Releasing
+Releases are built and published locally (no CI). Each version segment must be `0..99`:
+
+```bash
+scripts/release.sh 2.0.0 "What's new in this version"
+```
+
+The script verifies a clean working tree and new tag, builds the signed APK, publishes it to the public **[Xentimus/Fioritura-releases](https://github.com/Xentimus/Fioritura-releases)** repo using a scoped fine-grained token (`githubToken=...` in `keystore.properties` or `FIORITURA_RELEASE_TOKEN`), and tags `vX.Y.Z` in this repo. Release notes are shown inside the app.
+
+One-time release repo setup:
+1. Create the public repo: `gh repo create Xentimus/Fioritura-releases --public --add-readme`.
+2. Create a fine-grained GitHub token scoped only to `Xentimus/Fioritura-releases` with **Contents: Read and write**.
+3. Save it as `githubToken=github_pat_...` in `keystore.properties` (or export `FIORITURA_RELEASE_TOKEN`).
+
+> Keep a safe backup of your release keystore and password—every release must be signed with the same key for in-app updates to install cleanly. Uninstall any debug build before installing a release build.
+
+### Adding a Built-in Exercise
+Append an `Exercise(...)` to `ExerciseLibrary.all` in [Exercise.kt](app/src/main/java/com/xentimus/fioritura/data/Exercise.kt) and add its Greek localization in [ExerciseTexts.kt](app/src/main/java/com/xentimus/fioritura/data/ExerciseTexts.kt). Patterns are written by major-scale degree, e.g. `n(1.0, 1, 3, 5, 8, 5, 3) + hold(1, 2.0)`. To include it in a built-in routine, add its `id` in [Routine.kt](app/src/main/java/com/xentimus/fioritura/data/Routine.kt).
